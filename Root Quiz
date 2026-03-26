@@ -1,0 +1,102 @@
+[
+  {
+    "question": "What does the Latin root 'aud' (as in audio or audience) mean?",
+    "options": ["To see", "To hear", "To speak", "To feel"],
+    "answer": "To hear"
+  },
+  {
+    "question": "What does the Greek root 'astro' or 'aster' (as in astronaut or asteroid) mean?",
+    "options": ["Moon", "Sun", "Star", "Planet"],
+    "answer": "Star"
+  },
+  {
+    "question": "What does the Greek root 'bio' (as in biology or biography) mean?",
+    "options": ["Earth", "Life", "Air", "Water"],
+    "answer": "Life"
+  },
+  {
+    "question": "What does the Greek root 'chron' (as in chronological or synchronize) mean?",
+    "options": ["Space", "Time", "Distance", "Speed"],
+    "answer": "Time"
+  },
+  {
+    "question": "What does the Latin root 'dict' (as in dictate or predict) mean?",
+    "options": ["To write", "To read", "To say or speak", "To listen"],
+    "answer": "To say or speak"
+  },
+  {
+    "question": "What does the Greek root 'geo' (as in geography or geology) mean?",
+    "options": ["Sky", "Ocean", "Earth", "Fire"],
+    "answer": "Earth"
+  },
+  {
+    "question": "What does the Greek root 'graph' (as in autograph or paragraph) mean?",
+    "options": ["To draw", "To write", "To paint", "To erase"],
+    "answer": "To write"
+  },
+  {
+    "question": "What does the Greek root 'hydr' (as in hydrate or hydrant) mean?",
+    "options": ["Fire", "Earth", "Air", "Water"],
+    "answer": "Water"
+  },
+  {
+    "question": "What does the Latin root 'ject' (as in eject or project) mean?",
+    "options": ["To catch", "To hold", "To throw", "To drop"],
+    "answer": "To throw"
+  },
+  {
+    "question": "What does the Greek suffix '-logy' (as in biology or psychology) mean?",
+    "options": ["The study of", "The fear of", "The love of", "The creation of"],
+    "answer": "The study of"
+  },
+  {
+    "question": "What does the Greek root 'meter' or 'metr' (as in thermometer or metric) mean?",
+    "options": ["To weigh", "To count", "To measure", "To guess"],
+    "answer": "To measure"
+  },
+  {
+    "question": "What does the Latin root 'mit' or 'miss' (as in transmit or mission) mean?",
+    "options": ["To receive", "To keep", "To send", "To take"],
+    "answer": "To send"
+  },
+  {
+    "question": "What does the Greek root 'path' (as in sympathy or pathology) mean?",
+    "options": ["Thought or mind", "Feeling or disease", "Body or flesh", "Bone or blood"],
+    "answer": "Feeling or disease"
+  },
+  {
+    "question": "What does the Latin/Greek root 'ped' or 'pod' (as in pedal or podiatrist) mean?",
+    "options": ["Hand", "Foot", "Head", "Arm"],
+    "answer": "Foot"
+  },
+  {
+    "question": "What does the Greek root 'phon' (as in telephone or symphony) mean?",
+    "options": ["Light", "Sound", "Heat", "Cold"],
+    "answer": "Sound"
+  },
+  {
+    "question": "What does the Greek root 'photo' (as in photograph or photosynthesis) mean?",
+    "options": ["Darkness", "Color", "Light", "Shadow"],
+    "answer": "Light"
+  },
+  {
+    "question": "What does the Latin root 'port' (as in transport or portable) mean?",
+    "options": ["To carry", "To drop", "To lift", "To push"],
+    "answer": "To carry"
+  },
+  {
+    "question": "What does the Latin root 'rupt' (as in erupt or interrupt) mean?",
+    "options": ["To fix", "To build", "To break", "To join"],
+    "answer": "To break"
+  },
+  {
+    "question": "What does the Latin root 'struct' (as in construct or structure) mean?",
+    "options": ["To destroy", "To build", "To plan", "To design"],
+    "answer": "To build"
+  },
+  {
+    "question": "What does the Greek root 'therm' (as in thermal or thermostat) mean?",
+    "options": ["Cold", "Wind", "Rain", "Heat"],
+    "answer": "Heat"
+  }
+]
